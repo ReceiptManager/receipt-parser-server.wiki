@@ -10,7 +10,7 @@ docker run -p [YOUR-IP]:8721:8721  monolidth/receipt-parser
 
 If you want to execute the container in the background. Please add the `-d` flag.
 ```
-docker run -p [YOUR-IP]:8721:8721  monolidth/receipt-parser
+docker run -d -p [YOUR-IP]:8721:8721  monolidth/receipt-parser
 ```
 
 ### Verify
