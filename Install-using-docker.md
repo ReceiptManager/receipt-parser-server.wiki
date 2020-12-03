@@ -1,5 +1,5 @@
 ### Build using docker
-The `receipt-parser-server` image get build automatically using docker hub. You can find the latest image at [docker hub](  https://hub.docker.com/repository/docker/monolidth/receipt-parser). The installation becomes very simple. 
+The `receipt-parser-server` image get build automatically using docker hub. You can find the latest image at [docker hub](https://hub.docker.com/r/monolidth/receipt-parser). The installation becomes very simple. 
 
 1. First, pull the **docker image** from docker hub 
 2. After, run the image.
