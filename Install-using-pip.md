@@ -3,7 +3,7 @@
 First, clone the repository.
 
 ```
-git clone https://github.com/ReceiptManager/Server
+git clone https://github.com/ReceiptManager/receipt-parser-server
 ```
 
 After go in the server directory and install the required dependencies
