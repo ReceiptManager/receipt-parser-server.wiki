@@ -55,4 +55,6 @@ make serve
   <img src="https://i.imgur.com/J81IIzV.png">
 </p>
 
-Now, the setup is complete. You can use the server using the [receipt-manager-app](https://github.com/ReceiptManager/receipt-manager-app).The server IP and server API token is shown in the console. Change the them in the app settings.
+Now, the setup is complete. You can use the server using the [receipt-manager-app](https://github.com/ReceiptManager/receipt-manager-app).The  server API token is shown in the console. 
+
+Now, go the the `receipt-manager-app` and change the app settings.
