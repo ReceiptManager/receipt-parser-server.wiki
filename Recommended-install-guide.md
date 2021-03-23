@@ -17,9 +17,10 @@ git clone https://github.com/ReceiptManager/receipt-parser-server
  Please notice that you install following packages with your favorite package manager:
 * python
 * python-pip
-* libmagickwand-dev (*)
-
-(*) please note that the name depend on your distribution. On arch it is called `libmagickwand`
+* libmagickwand-dev 
+* tesseract-ocr-all
+* libgl1-mesa-glx
+* libmagickwand-dev
 
 After, install the python dependencies. You may run this as `root`.
 ```
